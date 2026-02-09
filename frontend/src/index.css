@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-background text-text antialiased;
+    background-image: linear-gradient(to bottom right, #F3F4F6, #EFF6FF);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-5 py-2.5 bg-primary text-white rounded-xl hover:bg-primaryDark transition-all duration-300 font-medium shadow-md shadow-blue-200 hover:shadow-lg hover:shadow-blue-300 active:scale-95 transform;
+  }
+
+  .btn-outline {
+    @apply px-5 py-2.5 bg-white text-primary border border-gray-200 rounded-xl hover:bg-gray-50 transition-all duration-300 font-medium;
+  }
+
+  .card {
+    @apply bg-surface rounded-2xl shadow-card p-6 border border-gray-100/50 hover:shadow-soft transition-shadow duration-300;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all duration-200 text-gray-700 placeholder-gray-400;
+  }
+
+  .nav-link {
+    @apply text-gray-500 hover:text-primary transition-colors font-medium text-sm;
+  }
+
+  .nav-link-active {
+    @apply text-primary font-semibold bg-blue-50 px-3 py-1.5 rounded-lg;
+  }
+}
